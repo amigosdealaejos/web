@@ -302,6 +302,8 @@ PAGINAS = [
      "Lo que todavía no sabemos de la historia de Alaejos: todas las dudas que siguen en estudio en esta web, por si alguien puede resolverlas."),
     ("quienes-somos/", "quienes-somos", "", "Quiénes somos",
      "Qué es Amigos de Alaejos, con qué criterio se escribe, cómo citar esta web y de dónde proceden sus imágenes."),
+    ("privacidad/", "privacidad", "", "Aviso de privacidad",
+     "Qué datos personales recoge Amigos de Alaejos, para qué, quién interviene y cómo ejercer sus derechos. Sin cookies ni analítica."),
     ("buscar/", "buscar", "", "Buscar",
      "Buscador de Amigos de Alaejos: encuentre cualquier nombre, lugar o fecha en las páginas de la web."),
 ]
@@ -420,7 +422,7 @@ def pie(base):
     otras = "".join(f'<a href="{u}">{n}</a>' for n, u in OTRAS_WEBS)
     propias = "".join(f'<a href="{base}{r}">{n}</a>' for n, r in [
         ("Quiénes somos", "quienes-somos/"), ("Preguntas abiertas", "preguntas-abiertas/"),
-        ("Mapa", "patrimonio/mapa/"), ("Alaejos en fechas", "historia-del-pueblo/cronologia/"), ("Calendario de fiestas", "fiestas-y-eventos/#calendario"), ("Bibliografía", "biblioteca/bibliografia/"), ("Glosario", "biblioteca/glosario/"), ("Buscar", "buscar/"), ("Colabora", "colabora/")])
+        ("Mapa", "patrimonio/mapa/"), ("Alaejos en fechas", "historia-del-pueblo/cronologia/"), ("Calendario de fiestas", "fiestas-y-eventos/#calendario"), ("Bibliografía", "biblioteca/bibliografia/"), ("Glosario", "biblioteca/glosario/"), ("Buscar", "buscar/"), ("Colabora", "colabora/"), ("Privacidad", "privacidad/")])
     return (f'<footer class="pie"><div class="pie-in"><div class="horizonte" aria-hidden="true"></div>'
             f'<p><strong>{NOMBRE}.</strong> Archivo abierto de historia, patrimonio y memoria de la villa de Alaejos (Valladolid).</p>'
             f'<div class="otras">{propias}</div>'
@@ -716,7 +718,7 @@ def glosario_datos():
 
 def enlazar_glosario(s, base, frag):
     """Primera aparición de cada término en el texto corrido: enlace discreto al glosario."""
-    if frag in ("glosario", "vocabulario", "bibliografia", "buscar", "preguntas", "inicio", "novedades", "colabora", "quienes-somos") \
+    if frag in ("glosario", "vocabulario", "bibliografia", "buscar", "preguntas", "inicio", "novedades", "colabora", "quienes-somos", "privacidad") \
             or frag in ARTICULOS:   # los artículos de los programas se reproducen tal cual
         return
     datos = glosario_datos()
@@ -1332,7 +1334,7 @@ FORMULARIO = """<form class="form" id="form-contacto" novalidate>
     </select></div>
   <div class="campo"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" required></textarea></div>
   <div class="trampa" aria-hidden="true"><label for="f-web">No rellenar</label><input id="f-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
-  <label class="consent" for="f-acepto"><input id="f-acepto" name="acepto" type="checkbox" required><span>Acepto que mis datos se usen solo para responder a este mensaje.</span></label>
+  <label class="consent" for="f-acepto"><input id="f-acepto" name="acepto" type="checkbox" required><span>Acepto que mis datos se usen solo para responder a este mensaje, según el <a href="{{BASE}}privacidad/">aviso de privacidad</a>.</span></label>
   <button class="btn enviar" id="f-enviar" type="submit">Enviar mensaje</button>
   <p class="estado" id="f-estado" role="status" aria-live="polite"></p>
 </form>

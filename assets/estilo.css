@@ -412,6 +412,7 @@ a.glosa:hover { color: var(--sepia); }
 .revision { font-family: var(--f-util); font-size: 0.86rem; color: var(--tenue); margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; align-items: baseline; }
 .revision details.citar summary { cursor: pointer; color: var(--sepia); }
 .revision details.citar p { margin: 0.4rem 0 0; padding: 0.6rem 0.8rem; background: var(--papel-2, #f5f1ea); border-radius: 4px; font-size: 0.85rem; user-select: all; }
+.crono-estudio { font-family: var(--f-util); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; color: var(--sepia); border: 1px solid currentColor; border-radius: 3px; padding: 0 0.35em; margin-left: 0.3em; white-space: nowrap; vertical-align: 0.08em; }
 .cronologia .crono-ver { font-family: var(--f-util); font-size: 0.82rem; white-space: nowrap; margin-left: 0.3em; }
 .submenu-grupo { color: var(--tinta); font-weight: 600; white-space: nowrap; }
 .submenu-grupo::after { content: ":"; }
