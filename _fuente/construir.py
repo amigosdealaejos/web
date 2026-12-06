@@ -235,7 +235,7 @@ PAGINAS = [
     ("patrimonio/visitar-alaejos/", "visitar", "patrimonio", "Visitar Alaejos",
      "Cómo visitar Alaejos: Oficina de Turismo, visitas guiadas gratuitas, museo de arte sacro, castillo y un paseo por el pueblo de la Plaza Mayor a la Casita."),
     ("patrimonio/mapa/", "mapa", "patrimonio", "Mapa de Alaejos",
-     "Mapa de los lugares de Alaejos que aparecen en esta web: iglesias, ermita, castillo, Plaza Mayor, el Caño y otros, con enlace a cada página."),
+     "Mapa de Alaejos con sus monumentos, las casas blasonadas y otros lugares de interés: iglesias, castillo, Plaza Mayor, ermita de la Casita, teatro y plaza de toros, con enlace a cada página."),
     ("fiestas-y-eventos/", "fiestas", "fiestas", "Fiestas y tradiciones",
      "El año festivo de Alaejos mes a mes: quintos, San Antón, Semana Santa, la romería de mayo, la Mariseca, las fiestas de septiembre y los toros."),
     ("fiestas-y-eventos/semana-santa/", "fiestas-semana-santa", "fiestas", "Cuaresma y Semana Santa",
