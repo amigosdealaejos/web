@@ -446,7 +446,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, clave, og, es_portada=False, extra
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{esc(titulo_completo)}"><meta property="og:description" content="{esc(descripcion)}"><meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="{NOMBRE}"><meta property="og:image" content="{URL_BASE}{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FDFCFA">
-<link rel="icon" href="{base}assets/escudo.png">
+<link rel="icon" type="image/png" href="{base}assets/favicon.png">
 <link rel="apple-touch-icon" href="{base}assets/icono-180.png">
 <link rel="manifest" href="{base}manifest.webmanifest">
 <link rel="preload" href="{base}assets/fuentes/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
