@@ -191,7 +191,7 @@ PAGINAS = [
     ("historia-del-pueblo/comercios-oficios-y-servicios-del-siglo-xx/", "h-comercios", "historia", "Comercios, oficios y servicios del siglo XX",
      "Quién llevaba cada tienda, taberna, taller y servicio de Alaejos entre 1901 y 2000, y la lista de alcaldes del siglo, según Antonio Lucas Varela."),
     ("historia-del-pueblo/los-comercios-en-los-anuncios-de-las-fiestas/", "h-anuncios", "historia", "Los comercios en los anuncios de las fiestas",
-     "Qué tiendas, bares, talleres y servicios se anunciaban en los programas de fiestas de Alaejos entre 1949 y 2025: más de dos mil anuncios, con su dirección, teléfono y lo que ofrecían."),
+     "Qué tiendas, bares, talleres y servicios se anunciaban en los programas de fiestas de Alaejos entre 1949 y 2025: casi dos mil anuncios de negocios del pueblo, con su dirección, teléfono y lo que ofrecían."),
     ("historia-del-pueblo/los-anuncios-de-las-fiestas-negocio-a-negocio/", "h-negocios", "historia", "Los anuncios de las fiestas, negocio a negocio",
      "Los anuncios de los programas de fiestas de Alaejos de 1949 a 2025, reunidos por negocio: cada tienda, bar o taller con la lista de los años en que se anunció."),
     ("historia-del-pueblo/historietas-chascarrillos-y-romances/", "h-chascarrillos", "historia", "Historietas, chascarrillos y romances",
