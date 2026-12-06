@@ -6,9 +6,9 @@
   </work>
   <movement-title>He visto a Carolina</movement-title>
   <identification>
-    <creator type="composer">De Marisa Santana</creator>
+    <creator type="composer">Music21</creator>
     <encoding>
-      <encoding-date>2026-11-17</encoding-date>
+      <encoding-date>2026-12-06</encoding-date>
       <software>music21 v.10.5.2</software>
       <supports element="beam" type="yes" />
       <supports element="stem" type="yes" />
@@ -22,48 +22,42 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pd38d0b9f90ac5731046f1a88c29e82f2">
-      <part-name />
+    <score-part id="P3b249872d931d263d8788bbfef9924ee">
+      <part-name>Flute</part-name>
+      <part-abbreviation>Fl</part-abbreviation>
+      <score-instrument id="I547cce92683d0d5c8d3d00586391fdb5">
+        <instrument-name>Flute</instrument-name>
+        <instrument-abbreviation>Fl</instrument-abbreviation>
+      </score-instrument>
+      <midi-instrument id="I547cce92683d0d5c8d3d00586391fdb5">
+        <midi-channel>1</midi-channel>
+        <midi-program>74</midi-program>
+      </midi-instrument>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="Pd38d0b9f90ac5731046f1a88c29e82f2">
+  <part id="P3b249872d931d263d8788bbfef9924ee">
     <!--========================= Measure 0 ==========================-->
     <measure implicit="no" number="0">
       <attributes>
         <divisions>10080</divisions>
         <key>
           <fifths>0</fifths>
-          <mode>major</mode>
         </key>
         <time>
           <beats>4</beats>
           <beat-type>4</beat-type>
         </time>
-        <clef>
-          <sign>G</sign>
-          <line>2</line>
-        </clef>
       </attributes>
       <direction>
         <direction-type>
           <metronome parentheses="no">
             <beat-unit>quarter</beat-unit>
-            <per-minute>120</per-minute>
+            <per-minute>100</per-minute>
           </metronome>
         </direction-type>
-        <sound tempo="120" />
+        <sound tempo="100" />
       </direction>
-      <note>
-        <rest />
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest />
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
       <note>
         <rest />
         <duration>5040</duration>
@@ -91,10 +85,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>vis</text>
         </lyric>
       </note>
@@ -105,11 +98,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>to a</text>
+          <syllabic>single</syllabic>
+          <text>to-a</text>
         </lyric>
       </note>
       <note>
@@ -119,10 +111,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Ca</text>
         </lyric>
       </note>
@@ -133,10 +124,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>ro</text>
         </lyric>
       </note>
@@ -148,7 +138,7 @@
         <duration>20160</duration>
         <type>half</type>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>li</text>
         </lyric>
       </note>
@@ -163,7 +153,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>na</text>
         </lyric>
       </note>
@@ -175,7 +165,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>o</text>
         </lyric>
       </note>
@@ -188,7 +178,7 @@
         <type>quarter</type>
         <dot />
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>lé</text>
         </lyric>
       </note>
@@ -214,7 +204,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -228,10 +217,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>pe</text>
         </lyric>
       </note>
@@ -242,10 +230,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>lo</text>
         </lyric>
       </note>
@@ -256,10 +243,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>col</text>
         </lyric>
       </note>
@@ -271,7 +257,7 @@
         <duration>20160</duration>
         <type>half</type>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>gan</text>
         </lyric>
       </note>
@@ -286,7 +272,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>do</text>
         </lyric>
       </note>
@@ -298,7 +284,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>o</text>
         </lyric>
       </note>
@@ -311,7 +297,7 @@
         <type>quarter</type>
         <dot />
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>lé</text>
         </lyric>
       </note>
@@ -323,7 +309,7 @@
         <duration>5040</duration>
         <type>eighth</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>pa</text>
         </lyric>
       </note>
@@ -337,10 +323,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>re</text>
         </lyric>
       </note>
@@ -351,11 +336,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
-          <text>ce u</text>
+          <syllabic>single</syllabic>
+          <text>ce-u</text>
         </lyric>
       </note>
       <note>
@@ -365,10 +349,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>na</text>
         </lyric>
       </note>
@@ -379,10 +362,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>pa</text>
         </lyric>
       </note>
@@ -394,7 +376,7 @@
         <duration>20160</duration>
         <type>half</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>lo</text>
         </lyric>
       </note>
@@ -421,7 +403,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>o</text>
         </lyric>
       </note>
@@ -434,7 +416,7 @@
         <type>quarter</type>
         <dot />
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>lé</text>
         </lyric>
       </note>
@@ -446,8 +428,8 @@
         <duration>5040</duration>
         <type>eighth</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
-          <text>de e</text>
+          <syllabic>single</syllabic>
+          <text>de-e</text>
         </lyric>
       </note>
     </measure>
@@ -460,10 +442,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>sas</text>
         </lyric>
       </note>
@@ -474,7 +455,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -488,7 +468,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -502,10 +481,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>vo</text>
         </lyric>
       </note>
@@ -517,7 +495,7 @@
         <duration>20160</duration>
         <type>half</type>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>lan</text>
         </lyric>
       </note>
@@ -532,7 +510,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>do</text>
         </lyric>
       </note>
@@ -544,7 +522,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>o</text>
         </lyric>
       </note>
@@ -556,19 +534,13 @@
         <duration>20160</duration>
         <type>half</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>lé.</text>
+          <syllabic>single</syllabic>
+          <text>lé</text>
         </lyric>
       </note>
-      <barline location="right">
-        <bar-style>light-light</bar-style>
-      </barline>
     </measure>
     <!--========================= Measure 9 ==========================-->
     <measure implicit="no" number="9">
-      <barline location="left">
-        <bar-style>light-light</bar-style>
-      </barline>
       <note>
         <pitch>
           <step>C</step>
@@ -576,7 +548,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -590,7 +561,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -616,10 +586,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>ti</text>
         </lyric>
       </note>
@@ -630,11 +599,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>ré un</text>
+          <syllabic>single</syllabic>
+          <text>re-un</text>
         </lyric>
       </note>
       <note>
@@ -644,10 +612,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>ti</text>
         </lyric>
       </note>
@@ -658,10 +625,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ro</text>
         </lyric>
       </note>
@@ -675,7 +641,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -689,11 +654,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
-          <text>la a</text>
+          <syllabic>single</syllabic>
+          <text>la-a</text>
         </lyric>
       </note>
       <note>
@@ -704,7 +668,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>re</text>
         </lyric>
       </note>
@@ -715,10 +679,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>na</text>
         </lyric>
       </note>
@@ -729,10 +692,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>ca</text>
         </lyric>
       </note>
@@ -744,7 +706,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>yó</text>
         </lyric>
       </note>
@@ -758,10 +720,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>va</text>
         </lyric>
       </note>
@@ -774,10 +735,9 @@
         <duration>5040</duration>
         <type>eighth</type>
         <accidental>flat</accidental>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>le</text>
         </lyric>
       </note>
@@ -796,11 +756,12 @@
       <note>
         <pitch>
           <step>B</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
+        <accidental>flat</accidental>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -814,10 +775,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>mo</text>
         </lyric>
       </note>
@@ -828,10 +788,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>re</text>
         </lyric>
       </note>
@@ -842,10 +801,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>na</text>
         </lyric>
       </note>
@@ -859,7 +817,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -873,7 +830,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -890,7 +846,7 @@
         <type>quarter</type>
         <accidental>flat</accidental>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>ra</text>
         </lyric>
       </note>
@@ -901,10 +857,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>yos</text>
         </lyric>
       </note>
@@ -915,7 +870,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -944,7 +898,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -958,7 +911,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -973,7 +925,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>di</text>
         </lyric>
       </note>
@@ -984,11 +936,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>go y</text>
+          <syllabic>single</syllabic>
+          <text>go-y</text>
         </lyric>
       </note>
       <note>
@@ -998,7 +949,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -1012,10 +962,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>di</text>
         </lyric>
       </note>
@@ -1026,10 +975,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>go</text>
         </lyric>
       </note>
@@ -1043,7 +991,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -1057,7 +1004,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -1072,7 +1018,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>vuel</text>
         </lyric>
       </note>
@@ -1083,11 +1029,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>vo a</text>
+          <syllabic>single</syllabic>
+          <text>vo-a</text>
         </lyric>
       </note>
       <note>
@@ -1097,10 +1042,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>de</text>
         </lyric>
       </note>
@@ -1112,7 +1056,7 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>cir</text>
         </lyric>
       </note>
@@ -1126,10 +1070,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>va</text>
         </lyric>
       </note>
@@ -1142,10 +1085,9 @@
         <duration>5040</duration>
         <type>eighth</type>
         <accidental>flat</accidental>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>le</text>
         </lyric>
       </note>
@@ -1164,11 +1106,12 @@
       <note>
         <pitch>
           <step>B</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
+        <accidental>flat</accidental>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -1182,10 +1125,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>mo</text>
         </lyric>
       </note>
@@ -1196,10 +1138,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>re</text>
         </lyric>
       </note>
@@ -1210,10 +1151,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>na</text>
         </lyric>
       </note>
@@ -1227,7 +1167,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -1241,7 +1180,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -1258,7 +1196,7 @@
         <type>quarter</type>
         <accidental>flat</accidental>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Guar</text>
         </lyric>
       </note>
@@ -1269,10 +1207,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>dia</text>
         </lyric>
       </note>
@@ -1283,10 +1220,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Ci</text>
         </lyric>
       </note>
@@ -1298,12 +1234,12 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>vil.</text>
+          <syllabic>single</syllabic>
+          <text>vil</text>
         </lyric>
       </note>
       <barline location="right">
-        <repeat direction="backward" />
+        <repeat direction="backward" times="2" />
       </barline>
     </measure>
   </part>

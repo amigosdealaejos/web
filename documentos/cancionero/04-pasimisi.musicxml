@@ -6,9 +6,9 @@
   </work>
   <movement-title>Pasimisí</movement-title>
   <identification>
-    <creator type="composer">Popular</creator>
+    <creator type="composer">Music21</creator>
     <encoding>
-      <encoding-date>2026-11-17</encoding-date>
+      <encoding-date>2026-12-06</encoding-date>
       <software>music21 v.10.5.2</software>
       <supports element="beam" type="yes" />
       <supports element="stem" type="yes" />
@@ -22,37 +22,41 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pc9d7f965dffab15889e6712cd892a657">
-      <part-name />
+    <score-part id="P361715c41bd5fdd6bdc802f55b866f5e">
+      <part-name>Flute</part-name>
+      <part-abbreviation>Fl</part-abbreviation>
+      <score-instrument id="I99b031fd1a481183f82d5420d14f4b42">
+        <instrument-name>Flute</instrument-name>
+        <instrument-abbreviation>Fl</instrument-abbreviation>
+      </score-instrument>
+      <midi-instrument id="I99b031fd1a481183f82d5420d14f4b42">
+        <midi-channel>1</midi-channel>
+        <midi-program>74</midi-program>
+      </midi-instrument>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="Pc9d7f965dffab15889e6712cd892a657">
-    <!--========================= Measure 0 ==========================-->
-    <measure implicit="no" number="0">
+  <part id="P361715c41bd5fdd6bdc802f55b866f5e">
+    <!--========================= Measure 1 ==========================-->
+    <measure implicit="no" number="1">
       <attributes>
         <divisions>10080</divisions>
         <key>
-          <fifths>0</fifths>
-          <mode>major</mode>
+          <fifths>1</fifths>
         </key>
         <time>
           <beats>2</beats>
           <beat-type>4</beat-type>
         </time>
-        <clef>
-          <sign>G</sign>
-          <line>2</line>
-        </clef>
       </attributes>
       <direction>
         <direction-type>
           <metronome parentheses="no">
             <beat-unit>quarter</beat-unit>
-            <per-minute>108</per-minute>
+            <per-minute>100</per-minute>
           </metronome>
         </direction-type>
-        <sound tempo="108" />
+        <sound tempo="100" />
       </direction>
       <note>
         <pitch>
@@ -61,10 +65,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Pa</text>
         </lyric>
       </note>
@@ -75,11 +78,10 @@
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <stem>up</stem>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>si</text>
         </lyric>
       </note>
@@ -90,11 +92,10 @@
         </pitch>
         <duration>2520</duration>
         <type>16th</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>mi</text>
         </lyric>
       </note>
@@ -106,67 +107,8 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>sí</text>
-        </lyric>
-      </note>
-    </measure>
-    <!--========================= Measure 1 ==========================-->
-    <measure implicit="no" number="1">
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem>up</stem>
-        <beam number="1">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
-          <text>pa</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <stem>up</stem>
-        <beam number="1">continue</beam>
-        <beam number="2">begin</beam>
-        <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
-          <text>si</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2520</duration>
-        <type>16th</type>
-        <stem>up</stem>
-        <beam number="1">end</beam>
-        <beam number="2">end</beam>
-        <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
-          <text>mi</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>sá</text>
         </lyric>
       </note>
     </measure>
@@ -179,7 +121,62 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>pa</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>si</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2520</duration>
+        <type>16th</type>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>mi</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <lyric name="1" number="1">
+          <syllabic>single</syllabic>
+          <text>sá</text>
+        </lyric>
+      </note>
+    </measure>
+    <!--========================= Measure 3 ==========================-->
+    <measure implicit="no" number="3">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -193,7 +190,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -207,10 +203,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>ca</text>
         </lyric>
       </note>
@@ -221,16 +216,15 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>lle</text>
         </lyric>
       </note>
     </measure>
-    <!--========================= Measure 3 ==========================-->
-    <measure implicit="no" number="3">
+    <!--========================= Measure 4 ==========================-->
+    <measure implicit="no" number="4">
       <note>
         <pitch>
           <step>G</step>
@@ -238,11 +232,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
-          <text>de Al</text>
+          <syllabic>single</syllabic>
+          <text>de-Al</text>
         </lyric>
       </note>
       <note>
@@ -252,10 +245,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>ca</text>
         </lyric>
       </note>
@@ -267,13 +259,13 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>lá</text>
         </lyric>
       </note>
     </measure>
-    <!--========================= Measure 4 ==========================-->
-    <measure implicit="no" number="4">
+    <!--========================= Measure 5 ==========================-->
+    <measure implicit="no" number="5">
       <note>
         <pitch>
           <step>A</step>
@@ -281,7 +273,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -295,11 +286,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
-          <text>de a</text>
+          <syllabic>single</syllabic>
+          <text>de-a</text>
         </lyric>
       </note>
       <note>
@@ -309,10 +299,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>lan</text>
         </lyric>
       </note>
@@ -323,16 +312,15 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>te</text>
         </lyric>
       </note>
     </measure>
-    <!--========================= Measure 5 ==========================-->
-    <measure implicit="no" number="5">
+    <!--========================= Measure 6 ==========================-->
+    <measure implicit="no" number="6">
       <note>
         <pitch>
           <step>G</step>
@@ -340,10 +328,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>co</text>
         </lyric>
       </note>
@@ -354,10 +341,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>rren</text>
         </lyric>
       </note>
@@ -368,10 +354,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>mu</text>
         </lyric>
       </note>
@@ -383,17 +368,15 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <accidental>sharp</accidental>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>cho</text>
         </lyric>
       </note>
     </measure>
-    <!--========================= Measure 6 ==========================-->
-    <measure implicit="no" number="6">
+    <!--========================= Measure 7 ==========================-->
+    <measure implicit="no" number="7">
       <note>
         <pitch>
           <step>A</step>
@@ -401,7 +384,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -415,11 +397,10 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
-          <text>de a</text>
+          <syllabic>single</syllabic>
+          <text>de-a</text>
         </lyric>
       </note>
       <note>
@@ -429,10 +410,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>trás</text>
         </lyric>
       </note>
@@ -443,7 +423,6 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
           <syllabic>single</syllabic>
@@ -451,8 +430,8 @@
         </lyric>
       </note>
     </measure>
-    <!--========================= Measure 7 ==========================-->
-    <measure implicit="no" number="7">
+    <!--========================= Measure 8 ==========================-->
+    <measure implicit="no" number="8">
       <note>
         <pitch>
           <step>G</step>
@@ -460,10 +439,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <lyric name="1" number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>pi</text>
         </lyric>
       </note>
@@ -474,10 +452,9 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
         <lyric name="1" number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>single</syllabic>
           <text>lla</text>
         </lyric>
       </note>
@@ -489,13 +466,10 @@
         <duration>10080</duration>
         <type>quarter</type>
         <lyric name="1" number="1">
-          <syllabic>end</syllabic>
-          <text>rán.</text>
+          <syllabic>single</syllabic>
+          <text>rán</text>
         </lyric>
       </note>
-      <barline location="right">
-        <repeat direction="backward" />
-      </barline>
     </measure>
   </part>
 </score-partwise>

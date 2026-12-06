@@ -1,6 +1,11 @@
 [
  {
   "fecha": "2026-12-06",
+  "titulo": "El Cancionero, con las partituras revisadas de Antonio Lucas Varela",
+  "html": "Antonio Lucas Varela ha revisado las partituras del <a href=\"{{BASE}}biblioteca/cancionero/\">Cancionero de Alaejos</a> y ha añadido 25 canciones, casi todas de corro y de juego: «Caballito blanco», «Antón Pirulero», «La Tarara», «El patio de mi casa», «Cinco lobitos», la rumba alaejana, el «Romance de la coronela», «El milagro de san Antonio», los gozos a la Virgen y la jota de la vendimia que dejaron los segadores extremeños, entre otras. Cada una tiene su audio, su partitura en PDF y la partitura editable. El Cancionero sigue ahora su numeración, del 1 al 60, y añade el manuscrito del himno para canto y piano."
+ },
+ {
+  "fecha": "2026-12-06",
   "titulo": "El mapa, con monumentos y casas blasonadas",
   "html": "El <a href=\"{{BASE}}patrimonio/mapa/\">mapa de Alaejos</a> pasa de 4 a 27 lugares: los monumentos, once casas blasonadas y edificios civiles, y otros como el teatro, la plaza de toros, el monumento al carro aguador, el Museo Etnográfico, Valdefuentes, el Caño, el Arca Madre y la cruz de Carrezamora, cada uno con enlace a su página. Quedan en estudio los que aún no sabemos situar, como el Conventillo o el Árbol de la Virgen. Idea de José Javier, que ha aportado también la posición del Caño, el Arca Madre, la cruz y el museo."
  },
