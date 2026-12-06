@@ -351,11 +351,12 @@ mark { background: var(--resalte); color: inherit; padding: 0 0.1em; border-radi
 .mapa-alto { height: 34rem; max-height: 75vh; }
 .pin, .pin-ley { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%;
   font: 700 12px/1 var(--f-util); color: #fff; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.45); box-sizing: border-box; }
-.pin-ley { width: 20px; height: 20px; font-size: 10px; vertical-align: -4px; box-shadow: none; border-color: transparent; }
+.ley { display: inline-flex; align-items: center; gap: 0.35em; white-space: nowrap; vertical-align: bottom; }
+.pin-ley { flex: none; width: 18px; height: 18px; font-size: 10px; line-height: 1; box-shadow: none; border: 0; }
 .leaflet-marker-icon.pin { display: flex; text-align: center; }
 .pin-m { background: #7B2D26; } .pin-c { background: #9A6B2F; } .pin-o { background: #4E6B3A; }
 .pin.pin-aprox, .pin-ley.pin-aprox { border: 2px dashed #fff; outline: 1px solid rgba(0,0,0,.35); }
-.pin-ley.pin-aprox { border-color: #fff; outline-color: #7B2D26; }
+.pin-ley.pin-aprox { border: 2px dashed #fff; outline: 0; box-shadow: 0 0 0 1px #7B2D26; }
 .mapa-vistas { display: flex; flex-direction: column; background: #fff; }
 .mapa-vistas button { font: 600 12px/1.2 var(--f-util); padding: 6px 8px; border: 0; background: #fff; color: #222; cursor: pointer; text-align: left; }
 .mapa-vistas button + button { border-top: 1px solid #ccc; }
