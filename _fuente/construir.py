@@ -303,7 +303,7 @@ PAGINAS = [
     ("quienes-somos/", "quienes-somos", "", "Quiénes somos",
      "Qué es Amigos de Alaejos, con qué criterio se escribe, cómo citar esta web y de dónde proceden sus imágenes."),
     ("privacidad/", "privacidad", "", "Aviso de privacidad",
-     "Qué datos personales recoge Amigos de Alaejos, para qué, quién interviene y cómo ejercer sus derechos. Sin cookies ni analítica."),
+     "Qué datos personales pasan por Amigos de Alaejos, para qué se usan y quién interviene. Sin cookies, sin analítica y sin guardar datos."),
     ("buscar/", "buscar", "", "Buscar",
      "Buscador de Amigos de Alaejos: encuentre cualquier nombre, lugar o fecha en las páginas de la web."),
 ]

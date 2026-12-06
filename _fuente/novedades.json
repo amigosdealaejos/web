@@ -2,7 +2,7 @@
  {
   "fecha": "2026-12-06",
   "titulo": "Aviso de privacidad y fechas en estudio",
-  "html": "Nueva página con el <a href=\"{{BASE}}privacidad/\">aviso de privacidad</a>: qué datos recoge el formulario de contacto, quién interviene y cómo ejercer sus derechos. En <a href=\"{{BASE}}historia-del-pueblo/cronologia/\">Alaejos en fechas</a>, las fechas en las que las fuentes no coinciden llevan ahora la marca «en estudio». La fundación del <a href=\"{{BASE}}historia-del-pueblo/siglos-xvi-y-xvii/\">convento franciscano</a> suma una tercera fecha, 1575, que da el registro de la propia orden. Y la página de <a href=\"{{BASE}}historia-del-pueblo/las-elecciones-en-alaejos/\">las elecciones</a> explica cómo se cuentan sus 59 votaciones y cuáles faltan."
+  "html": "Nueva página con el <a href=\"{{BASE}}privacidad/\">aviso de privacidad</a>: qué datos pasan por el formulario de contacto, para qué y quién interviene. En <a href=\"{{BASE}}historia-del-pueblo/cronologia/\">Alaejos en fechas</a>, las fechas en las que las fuentes no coinciden llevan ahora la marca «en estudio». La fundación del <a href=\"{{BASE}}historia-del-pueblo/siglos-xvi-y-xvii/\">convento franciscano</a> suma una tercera fecha, 1575, que da el registro de la propia orden. Y la página de <a href=\"{{BASE}}historia-del-pueblo/las-elecciones-en-alaejos/\">las elecciones</a> explica cómo se cuentan sus 59 votaciones y cuáles faltan."
  },
  {
   "fecha": "2026-12-06",
