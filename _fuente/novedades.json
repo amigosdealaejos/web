@@ -1,5 +1,10 @@
 [
  {
+  "fecha": "2026-12-06",
+  "titulo": "Las elecciones en Alaejos",
+  "html": "Nueva página con <a href=\"{{BASE}}historia-del-pueblo/las-elecciones-en-alaejos/\">los resultados de Alaejos en 59 votaciones desde 1977</a>: generales, municipales, autonómicas, europeas y referendos, con la participación, el voto de cada partido, los concejales y los alcaldes, y todas las cifras para descargar. Faltan las autonómicas de 1983 a 2007, los referendos de 1976 y 1978 y las elecciones de la Segunda República, que quedan en estudio."
+ },
+ {
   "fecha": "2026-12-04",
   "titulo": "Las fotografías de Juan Pablo Mangas Mangas",
   "html": "Juan Pablo Mangas Mangas nos ha dado permiso para publicar fotografías de su colección. Las primeras van de 1952 a 1965: el lavajo del Castillo, la romería de la Casita en remolque, en carro y en camión, la escuela de chicas, la calle Juan Méndez, una cuadra, los empedradores, un juego de corro ante Santa María y la antigua plaza de toros de palos. Están en <a href=\"{{BASE}}historia-del-pueblo/fotografias-antiguas/\">Fotografías antiguas</a>."

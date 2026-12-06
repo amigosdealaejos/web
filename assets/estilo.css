@@ -658,6 +658,68 @@ rect.cl-calor-b { fill: var(--cl-calor); }
   .po-hb { grid-template-columns: 6.5rem minmax(0, 1fr) 5.6rem; font-size: 0.85rem; }
 }
 
+/* Las elecciones en Alaejos (assets/js/elecciones.js). Usa también las clases po-* de la población */
+.elecciones {
+  --el-psoe: #d6332b; --el-pp: #2a6fc9; --el-vox: #4f9a33; --el-izq: #7b4bb0; --el-cs: #d4701c; --el-centro: #008f86; --el-otras: #a39a8e;
+  --el-si: #4f7a3a; --el-no: #a2483a;
+}
+@media (prefers-color-scheme: dark) {
+  .elecciones { --el-psoe: #e5534b; --el-pp: #4a8ee0; --el-vox: #5fae44; --el-izq: #9a6fd0; --el-cs: #e07b26; --el-centro: #2aa39c; --el-otras: #7d756b; --el-si: #6f9e58; --el-no: #c46a5b; }
+}
+.el-s-psoe { stroke: var(--el-psoe); } .el-s-pp { stroke: var(--el-pp); } .el-s-vox { stroke: var(--el-vox); } .el-s-izq { stroke: var(--el-izq); }
+.el-s-cs { stroke: var(--el-cs); } .el-s-centro { stroke: var(--el-centro); } .el-s-otras { stroke: var(--el-otras); stroke-dasharray: 4 3; }
+.el-pt { stroke: var(--papel); stroke-width: 2; }
+.el-f-psoe { fill: var(--el-psoe); } .el-f-pp { fill: var(--el-pp); } .el-f-vox { fill: var(--el-vox); } .el-f-izq { fill: var(--el-izq); }
+.el-f-cs { fill: var(--el-cs); } .el-f-centro { fill: var(--el-centro); } .el-f-otras { fill: var(--el-otras); }
+.el-b-psoe { background: var(--el-psoe); } .el-b-pp { background: var(--el-pp); } .el-b-vox { background: var(--el-vox); } .el-b-izq { background: var(--el-izq); }
+.el-b-cs { background: var(--el-cs); } .el-b-centro { background: var(--el-centro); } .el-b-otras { background: var(--el-otras); }
+.el-b-si { background: var(--el-si); } .el-b-no { background: var(--el-no); }
+/* Tipos de elección en participación y censo: tinta, sepia y gris, con trazo y marca distintos */
+.el-l-congreso { stroke: var(--tinta); }
+.el-l-municipales { stroke: var(--sepia); }
+.el-l-autonomicas { stroke: var(--tenue); stroke-dasharray: 6 4; }
+.el-l-europeas { stroke: var(--tenue); stroke-dasharray: 2 3; }
+.el-p { stroke-width: 1.6; }
+.el-p-congreso { fill: var(--tinta); stroke: var(--papel); }
+.el-p-municipales { fill: var(--sepia); stroke: var(--papel); }
+.el-p-autonomicas { fill: var(--papel); stroke: var(--tenue); stroke-width: 2; }
+.el-p-europeas { fill: var(--tenue); stroke: var(--papel); }
+.el-p-referendum { fill: var(--papel); stroke: var(--tinta); stroke-width: 2; }
+.po-m.el-m-congreso { background: var(--tinta); }
+.po-m.el-m-municipales { background: var(--sepia); border-radius: 1px; }
+.po-m.el-m-autonomicas { background: var(--papel); box-shadow: inset 0 0 0 2px var(--tenue); }
+.po-m.el-m-europeas { background: var(--tenue); }
+.po-m.el-m-referendum { background: var(--papel); box-shadow: inset 0 0 0 2px var(--tinta); border-radius: 1px; transform: rotate(45deg) scale(0.85); }
+.po-series .po-m { margin-left: 0.1rem; }
+.el-elige { display: flex; align-items: center; gap: 0.5rem; flex: 0 1 30rem; min-width: 0; }
+.el-elige select { flex: 1 1 auto; min-width: 0; width: 100%; }
+.el-conc { list-style: none; padding: 0; margin: 0.4rem 0 1rem; display: grid; gap: 0.45rem; }
+.el-conc li { display: grid; grid-template-columns: 3rem auto minmax(0, 1fr); align-items: center; gap: 0.3rem 0.8rem; font-size: 0.92rem; }
+.el-ca { font-weight: 600; font-variant-numeric: tabular-nums; }
+.el-cs { display: flex; gap: 3px; }
+.el-sq { display: block; width: 16px; height: 16px; border-radius: 3px; }
+.el-cd { color: var(--tinta); }
+.el-al { color: var(--tenue); white-space: nowrap; }
+.el-dt { font-family: var(--f-titulo); font-weight: 400; font-size: 1.35rem; margin: 1.2rem 0 0.2rem; }
+.el-prov { font-family: var(--f-util); font-size: 0.8rem; color: var(--tenue); text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
+.el-barras { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.35rem; max-width: 46rem; }
+.el-barras li { display: grid; grid-template-columns: minmax(5rem, 9rem) minmax(0, 1fr) 7.5rem; align-items: center; gap: 0.6rem; font-size: 0.92rem; }
+.el-bn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.el-bb { height: 16px; }
+.el-bb i { display: block; height: 100%; min-width: 2px; border-radius: 0 4px 4px 0; }
+.el-bv { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.el-den { display: block; font-size: 0.8rem; color: var(--tenue); }
+.el-tabla tr.el-tot td { color: var(--tenue); }
+.el-tabla td a { white-space: nowrap; }
+.el-electos { list-style: none; padding: 0; margin: 0.3rem 0 1rem; font-size: 0.95rem; display: grid; gap: 0.3rem; }
+.el-electos .po-m { border-radius: 2px; }
+@media (max-width: 40rem) {
+  .el-conc li { grid-template-columns: 2.6rem auto; }
+  .el-cd { grid-column: 1 / -1; padding-left: 3.4rem; margin-top: -0.2rem; }
+  .el-sq { width: 13px; height: 13px; }
+  .el-barras li { grid-template-columns: 5.5rem minmax(0, 1fr) 6.2rem; font-size: 0.85rem; }
+}
+
 /* ---- Biblioteca: programas de fiestas ---- */
 .autoria { font-family: var(--f-util); font-size: 1rem; color: var(--tenue); margin: -0.2rem 0 1.6rem; }
 .programa .firma { font-family: var(--f-util); font-size: 1rem; color: var(--tenue); margin-bottom: 1.6em; }
