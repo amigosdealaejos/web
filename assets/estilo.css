@@ -418,6 +418,7 @@ a.glosa:hover { color: var(--sepia); }
 .letras { font-family: var(--f-util); font-size: 0.98rem; line-height: 2; margin: 0.4rem 0 1rem; }
 .letras a { display: inline-block; min-width: 1.6em; text-align: center; }
 section.letra[hidden], dl.vocab [hidden] { display: none; }
+section.dir-sec[hidden], #directorio-lista tr[hidden] { display: none; }
 dl.vocab dt { font-size: 0.98rem; letter-spacing: 0.02em; }
 dl.vocab dt .cat { font-weight: 400; font-style: italic; color: var(--tenue); letter-spacing: 0; margin-left: 0.25em; }
 dl.vocab dt .etq { font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--papel); background: var(--sepia); border-radius: var(--radio); padding: 0.05em 0.45em; margin-left: 0.4em; vertical-align: 0.12em; }
