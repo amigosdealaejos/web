@@ -765,3 +765,13 @@ ul.lista-docs { list-style: none; padding: 0 !important; }
 ul.lista-docs li { padding: 0.5rem 0; border-bottom: 1px solid var(--raya); margin: 0 !important; }
 ul.lista-docs .citado { display: block; font-family: var(--f-util); font-size: 0.86rem; color: var(--tenue); margin-top: 0.15rem; }
 .buscar-mas { margin: -1rem 0 2rem; }
+
+/* Anuncios de las fiestas, negocio a negocio */
+ul.negocios-indice { columns: 15rem; column-gap: 2rem; list-style: none; padding-left: 0; margin: 0.2em 0 1em; font-family: var(--f-util); font-size: 0.98rem; line-height: 1.35; }
+ul.negocios-indice li { break-inside: avoid; margin: 0 !important; padding: 0.2rem 0; }
+ul.negocios-indice li[hidden] { display: none; }
+ul.negocios-indice .nota { color: var(--tenue); font-size: 0.85rem; white-space: nowrap; }
+section.negocio { scroll-margin-top: 5rem; }
+section.negocio h3 { margin-top: 2em; }
+.negocio-meta { font-family: var(--f-util); font-size: 0.92rem; color: var(--tenue); margin: 0 0 0.2em; }
+.negocio-meta + .tabla-env { margin-top: 0.6em; }
