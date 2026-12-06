@@ -80,10 +80,10 @@
     {"t":"senado","f":"2026-11-29","censo":1052,"vot":886,"bl":12,"nu":11,"fu":"uh","r":[["PSOE-IU-MS","Senado de Progreso (PSOE-IU-MS)",1053],["PP","Partido Popular",991],["Vox","Vox",496],["Escaños en Blanco","Escaños en Blanco",6],["FE de las JONS","Falange Española de las JONS",4],["Podemos","Podemos",3],["PANCAL-URCI","Partido Nacionalista de Castilla y León-Unión Reformista Ciudadana",2],["PCTE","Partido Comunista de los Trabajadores de España",2]],"prov":1}
   ];
   var FAMILIA = {"PSOE": "psoe", "PSOE-IU-MS": "psoe", "PP": "pp", "AP": "pp", "AP-PDP": "pp", "AP-PDP-UL": "pp", "AP-PDP-PL": "pp", "CD": "pp", "UCD": "centro", "CDS": "centro", "Vox": "vox", "Cs": "cs", "PCE": "izq", "IU": "izq", "MUC": "izq", "Podemos": "izq", "Unidas Podemos": "izq", "Unidos Podemos": "izq", "Sumar": "izq", "UPeC-IU-IZC": "izq", "Podemos-IU": "izq", "IU-MS-VQ": "izq", "IU-Equo": "izq", "UC-CDS": "centro", "FORO Y CDS": "centro", "PODEMOS-IU": "izq"};
-  // Alcaldes desde 1979 según la lista de Antonio Lucas Varela (año en que empezó cada uno)
+  // Alcaldes desde 1979 según la lista de Antonio Lucas Varela (año en que empezó cada uno); 2023, registro de entidades locales
   var ALCALDES = { 1979: "Adelio Castaño Casquero", 1983: "Emilio Frutos Monsalvo", 1987: "Armando Caballero Morante",
     1991: "Emilio Frutos Monsalvo", 1995: "Javier Pérez Barba", 1999: "Cristina Aguado Lucas", 2007: "Carlos Mangas Nieto" };
-  var ALCALDES_HASTA = 2019; // de 2023 no consta
+  var ALCALDES_HASTA = 2023; // 2023: toma de posesión del 17-6-2023 (registro de entidades locales, vía ayuntamiento.es)
 
   var TIPOS = {
     congreso: { n: "Generales (Congreso)", c: "Generales", l: "Elecciones generales al Congreso" },
