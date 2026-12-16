@@ -21,7 +21,7 @@
     ensenada: { c: "Catastro de Ensenada", t: "Catastro de Ensenada, 1751, según el extracto de Adelio Castaño Casquero (programa de 1981)", u: H + "el-siglo-xviii/" },
     madoz: { c: "Madoz", t: "Pascual Madoz, Diccionario geográfico-estadístico-histórico (1845-1850), según el extracto de Azucena Hernández Amez (programa de 1991)", u: H + "el-siglo-xix/" },
     sepia: { c: "Alaejos, del sepia al color", t: "Armando Caballero Morante, Alaejos, del sepia al color (2001), tabla de evolución de la población", u: BASE + "biblioteca/bibliografia/#del-sepia-al-color" },
-    castano1993: { c: "Castaño, 1993", t: "Adelio Castaño, «Se quedó en proyecto», programa de 1993: memoria del ferrocarril de Valladolid a Fuentesaúco (1887)", u: H + "el-siglo-xx/" },
+    castano1993: { c: "Castaño, 1983", t: "Adelio Castaño, «Se quedó en proyecto», programa de 1983: memoria del ferrocarril de Valladolid a Fuentesaúco (1887)", u: H + "el-siglo-xx/" },
     castano1984: { c: "Castaño, 1984", t: "Adelio Castaño, 1984", u: H + "el-siglo-xx/" },
     prog1954: { c: "Programa de 1954", t: "Programa de fiestas de 1954", u: H + "el-siglo-xx/" },
     ineHecho: { c: "INE, censos", t: "INE, censos de población, población de hecho (serie publicada por Foro-Ciudad; 1950 y 1970 comprobadas en los tomos de esos censos en INEbase Historia)", u: "https://www.foro-ciudad.com/valladolid/alaejos/habitantes.html" },

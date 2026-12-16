@@ -257,7 +257,7 @@ PAGINAS = [
     ("biblioteca/", "biblioteca", "biblioteca", "Biblioteca",
      "Lo que se ha escrito, cantado y fotografiado sobre Alaejos: artículos de los programas de fiestas, libros, novenas, cancionero, vocabulario y documentos."),
     (PROG, "programas", "biblioteca", "Programas de fiestas",
-     "Los 178 artículos publicados en los programas de fiestas de Alaejos entre 1954 y 2026, íntegros y ordenados por años, con los programas originales."),
+     "Los 184 artículos publicados en los programas de fiestas de Alaejos entre 1954 y 2026, íntegros y ordenados por años, con los programas originales."),
     (PROG + "temas/", "programas-temas", "biblioteca", "Programas de fiestas por temas",
      "Los artículos de los programas de fiestas de Alaejos (1954–2026) en once temas: historia, señorío, patrimonio, personajes, oficios, fiestas, habla y más."),
     (PROG + "autores/", "programas-autores", "biblioteca", "Programas de fiestas por autores",
@@ -321,6 +321,11 @@ REDIRECCIONES = {
     "programas-de-las-fiestas-de-alaejos/": PROG,
     "fiestas-y-eventos/fiestas-y-tradiciones-de-alaejos/": "fiestas-y-eventos/",
     "mapa/": "patrimonio/mapa/",
+    # Artículos del programa de 1983 que estuvieron por error en el de 1993
+    PROG + "1993/historia-de-la-villa-de-alaejos/": PROG + "1983/historia-de-la-villa-de-alaejos/",
+    PROG + "1993/se-quedo-en-proyecto/": PROG + "1983/se-quedo-en-proyecto/",
+    PROG + "1993/el-hospital-del-buen-pastor-debe-convertirse-en-unidad-sanitaria-local/": PROG + "1983/el-hospital-del-buen-pastor-debe-convertirse-en-unidad-sanitaria-local/",
+    PROG + "1993/razon-y-necesidad-de-los-pequenos-museos-rurales/": PROG + "1983/razon-y-necesidad-de-los-pequenos-museos-rurales/",
 }
 
 ICONO_BUSCAR = ('<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
