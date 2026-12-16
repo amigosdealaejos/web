@@ -1,6 +1,11 @@
 [
  {
   "fecha": "2026-12-16",
+  "titulo": "Doce preguntas abiertas, resueltas o aclaradas",
+  "html": "Hemos revisado las <a href=\"{{BASE}}preguntas-abiertas/\">preguntas abiertas</a> con fuentes accesibles. Dos quedan resueltas: Julio Mangas murió el 20 de octubre de 2022, y Santa María es monumento por el decreto de 3 de junio de 1931, que la cita expresamente. Además, ya sabemos que «Vino de Alaejos, que sustenta niños y viejos» sale del capítulo «De la boda del mesón» de <em>La pícara Justina</em>, y que el «arcediano de Atra» y la fundación del convento en 1572 vienen de Madoz. Otras ocho dudas, sobre el castillo, la Casita, la desamortización o Antonio Paíno, se acotan con lo que dice Madoz hacia 1845."
+ },
+ {
+  "fecha": "2026-12-16",
   "titulo": "Ocho programas de fiestas más: de 1965 a 1979",
   "html": "Se incorporan los programas de 1965, 1968, 1969, 1970, 1972, 1973, 1975 y 1979, conservados en el archivo del Ayuntamiento. Sus dieciséis artículos ya están en la <a href=\"{{BASE}}biblioteca/programas-de-fiestas/#y1968\">biblioteca</a>: cómo era Alaejos en 1751 según el Catastro de Ensenada, de Jacinto Casas Rodríguez; los textos y versos de Cipriano Baraja Carretero; un programa de toros de 1861 y un nombramiento de alcaldes de 1740 del Archivo Municipal; «La Mariseca», sobre la silueta de toro que anunciaba cada agosto que habría toros; las cartas a un alaejano de José-Manuel, y el balance del primer Ayuntamiento democrático en <a href=\"{{BASE}}biblioteca/programas-de-fiestas/1979/deudas-realizaciones-y-proyectos/\">1979</a>. Sus 177 anuncios se suman a <a href=\"{{BASE}}historia-del-pueblo/los-comercios-en-los-anuncios-de-las-fiestas/\">Los comercios en los anuncios de las fiestas</a>, que llegan así a 2.076, de 58 programas."
  },
