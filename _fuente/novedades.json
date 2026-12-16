@@ -1,6 +1,11 @@
 [
  {
   "fecha": "2026-12-16",
+  "titulo": "Los cuadros de la Casa Consistorial",
+  "html": "La página de <a href=\"{{BASE}}patrimonio/la-plaza-mayor/#cuadros-del-ayuntamiento\">la Plaza Mayor</a> reúne las vistas de Alaejos que cuelgan en el Ayuntamiento: una acuarela, dos óleos, una grisalla del pórtico de Santa María y una fotografía panorámica, además del plano de las Normas Urbanísticas de 2021. Buscamos los nombres de sus autores."
+ },
+ {
+  "fecha": "2026-12-16",
   "titulo": "Programas de fiestas: 1983, 1993 y 1999",
   "html": "Los cuatro artículos que figuraban en el <a href=\"{{BASE}}biblioteca/programas-de-fiestas/#y1983\">programa de 1983</a> estaban por error en el de 1993; ya están en su año, y la «Historia de la villa de Alaejos» de José Sánchez Poncela recupera dos frases que faltaban, sus notas y su bibliografía. El <a href=\"{{BASE}}biblioteca/programas-de-fiestas/#y1993\">programa de 1993</a> tiene ahora sus artículos verdaderos: los relojes de sol de Alaejos, de Adolfo M. Araújo, y «Quintos» y soldados, de José Ojeda Nieto. Y se publican los cuatro del <a href=\"{{BASE}}biblioteca/programas-de-fiestas/#y1999\">programa de 1999</a>: el recuerdo del primer alcalde democrático, Adelio Castaño; el castillo en el siglo XVIII, de Ojeda; las inscripciones antiguas de la villa, de Araújo, y las cabañuelas, de Antonio Lucas Varela, con los nombres de los vientos. El artículo de Araújo de 1983 confirma además que el <a href=\"{{BASE}}patrimonio/iglesia-de-santa-maria/\">museo de arte sacro</a> nació ese año, tras un robo."
  },
