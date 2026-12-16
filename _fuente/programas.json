@@ -78,6 +78,12 @@
    "id": "a-asociacion-amigos-del-patrimonio-cultural-de-alaej"
   },
   {
+   "clave": "CBA",
+   "nombre": "Baraja Carretero, Cipriano",
+   "id": "a-baraja-carretero-cipriano",
+   "nota": "Incluye los textos firmados «C. B. C.» (1972 y 1975), que se le atribuyen por las iniciales, sin confirmar."
+  },
+  {
    "clave": "BAR",
    "nombre": "Baraja, José M.",
    "id": "a-baraja-jose-m"
@@ -108,6 +114,11 @@
    "clave": "JCA2",
    "nombre": "Casado Aguado, José María",
    "id": "a-casado-aguado-jose-maria"
+  },
+  {
+   "clave": "JCR",
+   "nombre": "Casas Rodríguez, Jacinto",
+   "id": "a-casas-rodriguez-jacinto"
   },
   {
    "clave": "ADE",
@@ -179,6 +190,11 @@
    "clave": "VMS",
    "nombre": "Martínez Sogorb, Victoria",
    "id": "a-martinez-sogorb-victoria"
+  },
+  {
+   "clave": "JML",
+   "nombre": "Menéndez de Lucas, Jesús",
+   "id": "a-menendez-de-lucas-jesus"
   },
   {
    "clave": "JMM",
@@ -330,6 +346,126 @@
    "cita": "Anónimo: «Riqueza artística». Programa de Fiestas Patronales de Alaejos, 1954."
   },
   {
+   "anio": "1968",
+   "slug": "como-era-alaejos-hace-doscientos-anos",
+   "titulo": "¿Cómo era Alaejos hace doscientos años?",
+   "autor": "Jacinto Casas Rodríguez",
+   "claves": [
+    "JCR"
+   ],
+   "tema": 1,
+   "palabras": 1047,
+   "cita": "Jacinto Casas Rodríguez: «¿Cómo era Alaejos hace doscientos años?». Programa de Fiestas Patronales de Alaejos, 1968."
+  },
+  {
+   "anio": "1968",
+   "slug": "recordando",
+   "titulo": "Recordando",
+   "autor": "Cipriano Baraja Carretero",
+   "claves": [
+    "CBA"
+   ],
+   "tema": 10,
+   "palabras": 171,
+   "cita": "Cipriano Baraja Carretero: «Recordando». Programa de Fiestas Patronales de Alaejos, 1968."
+  },
+  {
+   "anio": "1968",
+   "slug": "pasado-y-presente-de-un-pueblo-castellano",
+   "titulo": "Pasado y presente de un pueblo castellano",
+   "autor": "Cipriano Baraja Carretero",
+   "claves": [
+    "CBA"
+   ],
+   "tema": 1,
+   "palabras": 1775,
+   "cita": "Cipriano Baraja Carretero: «Pasado y presente de un pueblo castellano». Programa de Fiestas Patronales de Alaejos, 1968."
+  },
+  {
+   "anio": "1969",
+   "slug": "tradicion-festera-de-alaejos",
+   "titulo": "Tradición festera de Alaejos",
+   "autor": "Sin firma",
+   "claves": [
+    "SF"
+   ],
+   "tema": 6,
+   "palabras": 598,
+   "cita": "Anónimo: «Tradición festera de Alaejos». Programa de Fiestas Patronales de Alaejos, 1969."
+  },
+  {
+   "anio": "1969",
+   "slug": "a-la-reina-de-las-fiestas",
+   "titulo": "A la reina de las fiestas",
+   "autor": "Cipriano Baraja Carretero",
+   "claves": [
+    "CBA"
+   ],
+   "tema": 10,
+   "palabras": 225,
+   "cita": "Cipriano Baraja Carretero: «A la reina de las fiestas». Programa de Fiestas Patronales de Alaejos, 1969."
+  },
+  {
+   "anio": "1969",
+   "slug": "a-los-hombres-del-campo-de-alaejos",
+   "titulo": "A los hombres del campo de Alaejos",
+   "autor": "Jesús Menéndez de Lucas",
+   "claves": [
+    "JML"
+   ],
+   "tema": 5,
+   "palabras": 401,
+   "cita": "Jesús Menéndez de Lucas: «A los hombres del campo de Alaejos». Programa de Fiestas Patronales de Alaejos, 1969."
+  },
+  {
+   "anio": "1969",
+   "slug": "el-juego-de-la-fiesta",
+   "titulo": "El juego de la fiesta",
+   "autor": "Cipriano Baraja Carretero",
+   "claves": [
+    "CBA"
+   ],
+   "tema": 6,
+   "palabras": 259,
+   "cita": "Cipriano Baraja Carretero: «El juego de la fiesta». Programa de Fiestas Patronales de Alaejos, 1969."
+  },
+  {
+   "anio": "1970",
+   "slug": "carta-a-un-alaejano",
+   "titulo": "Carta a un alaejano",
+   "autor": "José-Manuel",
+   "claves": [
+    "JMA"
+   ],
+   "tema": 10,
+   "palabras": 947,
+   "cita": "José-Manuel: «Carta a un alaejano». Programa de Fiestas Patronales de Alaejos, 1970."
+  },
+  {
+   "anio": "1970",
+   "slug": "alaejos-villa-historica",
+   "titulo": "Alaejos, villa histórica",
+   "autor": "Julio Lucas Mediero",
+   "claves": [
+    "JLM"
+   ],
+   "tema": 3,
+   "palabras": 330,
+   "cita": "Julio Lucas Mediero: «Alaejos, villa histórica». Programa de Fiestas Patronales de Alaejos, 1970."
+  },
+  {
+   "anio": "1970",
+   "slug": "hechos-historicos",
+   "titulo": "Hechos históricos",
+   "autor": "Sin firma",
+   "claves": [
+    "SF"
+   ],
+   "tema": 9,
+   "palabras": 659,
+   "cita": "Anónimo: «Hechos históricos». Programa de Fiestas Patronales de Alaejos, 1970."
+  },
+  {
    "anio": "1971",
    "slug": "la-heraldica-municipal-de-alaejos",
    "titulo": "La heráldica municipal de Alaejos",
@@ -367,6 +503,78 @@
    "palabras": 650,
    "pdf_pagina": 20,
    "cita": "Félix-Carmelo García Martínez: «La comisión de festejos y la alegría organizada». Programa de Fiestas Patronales de Alaejos, 1971."
+  },
+  {
+   "anio": "1972",
+   "slug": "la-importancia-historico-estrategica-de-alaejos-en-el-siglo-xv",
+   "titulo": "La importancia histórico-estratégica de Alaejos en el siglo XV",
+   "autor": "Adolfo M. Araújo y González",
+   "claves": [
+    "ARA"
+   ],
+   "tema": 1,
+   "palabras": 937,
+   "cita": "Adolfo M. Araújo y González: «La importancia histórico-estratégica de Alaejos en el siglo XV». Programa de Fiestas Patronales de Alaejos, 1972."
+  },
+  {
+   "anio": "1972",
+   "slug": "carta-a-un-alaejano",
+   "titulo": "Carta a un alaejano",
+   "autor": "José-Manuel",
+   "claves": [
+    "JMA"
+   ],
+   "tema": 10,
+   "palabras": 628,
+   "cita": "José-Manuel: «Carta a un alaejano». Programa de Fiestas Patronales de Alaejos, 1972."
+  },
+  {
+   "anio": "1972",
+   "slug": "recuerdo-de-otras-fiestas-buscando-pelea",
+   "titulo": "Recuerdo de otras fiestas: «Buscando pelea»",
+   "autor": "C. B. C.",
+   "claves": [
+    "CBA"
+   ],
+   "tema": 10,
+   "palabras": 431,
+   "cita": "C. B. C.: «Recuerdo de otras fiestas: «Buscando pelea»». Programa de Fiestas Patronales de Alaejos, 1972."
+  },
+  {
+   "anio": "1975",
+   "slug": "la-mariseca",
+   "titulo": "La Mariseca",
+   "autor": "C. B. C.",
+   "claves": [
+    "CBA"
+   ],
+   "tema": 6,
+   "palabras": 434,
+   "cita": "C. B. C.: «La Mariseca». Programa de Fiestas Patronales de Alaejos, 1975."
+  },
+  {
+   "anio": "1979",
+   "slug": "un-poco-sobre-alaejos",
+   "titulo": "Un poco sobre Alaejos",
+   "autor": "Sin firma",
+   "claves": [
+    "SF"
+   ],
+   "tema": 1,
+   "palabras": 625,
+   "cita": "Anónimo: «Un poco sobre Alaejos». Programa de Fiestas Patronales de Alaejos, 1979."
+  },
+  {
+   "anio": "1979",
+   "slug": "deudas-realizaciones-y-proyectos",
+   "titulo": "Deudas, realizaciones y proyectos",
+   "autor": "Adelio Castaño Casquero",
+   "claves": [
+    "ADE"
+   ],
+   "tema": 1,
+   "palabras": 946,
+   "cita": "Adelio Castaño Casquero: «Deudas, realizaciones y proyectos». Programa de Fiestas Patronales de Alaejos, 1979."
   },
   {
    "anio": "1980",

@@ -257,7 +257,7 @@ PAGINAS = [
     ("biblioteca/", "biblioteca", "biblioteca", "Biblioteca",
      "Lo que se ha escrito, cantado y fotografiado sobre Alaejos: artículos de los programas de fiestas, libros, novenas, cancionero, vocabulario y documentos."),
     (PROG, "programas", "biblioteca", "Programas de fiestas",
-     "Los 184 artículos publicados en los programas de fiestas de Alaejos entre 1954 y 2026, íntegros y ordenados por años, con los programas originales."),
+     "Los 200 artículos publicados en los programas de fiestas de Alaejos entre 1954 y 2026, íntegros y ordenados por años, con los programas originales."),
     (PROG + "temas/", "programas-temas", "biblioteca", "Programas de fiestas por temas",
      "Los artículos de los programas de fiestas de Alaejos (1954–2026) en once temas: historia, señorío, patrimonio, personajes, oficios, fiestas, habla y más."),
     (PROG + "autores/", "programas-autores", "biblioteca", "Programas de fiestas por autores",
