@@ -271,7 +271,7 @@ PAGINAS = [
     ("biblioteca/imagenes-de-alaejos-una-antropologia-cultural/", "antropologia-imagenes", "biblioteca", "Las imágenes de «Alaejos. Una antropología cultural»",
      "Las 144 fotografías, dibujos y documentos del libro de Antonio Lucas Varela (2024): pozos, oficios, comercios, cofradías, fiestas, juegos y objetos del pueblo."),
     ("biblioteca/novena-de-la-virgen-de-la-casita/", "novena", "biblioteca", "La novena de la Virgen de la Casita",
-     "Las novenas a la Virgen de la Casita, patrona de Alaejos, en PDF: la original de 1865, la «Historia y novena» de 1952 y la edición actual de 2026."),
+     "Las novenas a la Virgen de la Casita, patrona de Alaejos, en PDF: la original de 1865, la de 1911 con poesías en honor de la patrona, la «Historia y novena» de 1952 y la edición actual de 2026."),
     ("biblioteca/bibliografia/", "bibliografia", "biblioteca", "Bibliografía",
      "Libros, estudios y artículos de los programas de fiestas sobre Alaejos citados en esta web, con las páginas en las que se usan."),
     ("biblioteca/versos-y-recuerdos/", "versos", "biblioteca", "Versos y recuerdos de los programas",
