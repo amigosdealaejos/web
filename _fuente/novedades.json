@@ -1,6 +1,11 @@
 [
  {
   "fecha": "2026-12-21",
+  "titulo": "Nuevas aclaraciones de José Ojeda Nieto: Santa María, la Casita y el castillo",
+  "html": "José Ojeda Nieto ha respondido a una segunda tanda de <a href=\"{{BASE}}preguntas-abiertas/\">preguntas abiertas</a>. En el <a href=\"{{BASE}}patrimonio/el-castillo/\">castillo</a> queda aclarado el cerco comunero de 1520: San Bartolomé fue el día en que los de Medina anunciaron que saldrían contra todo lo que «oliese a Fonseca», el cerco en regla empezó en octubre y la retirada fue el 6 de diciembre; el alcaide era Gonzalo Vela Núñez. En la <a href=\"{{BASE}}patrimonio/la-ermita-de-la-virgen-de-la-casita/\">ermita de la Casita</a> se añade un testamento de 1588, otorgado en Chile por el alaejano Pedro de Huerta, que todavía la llama de la Visitación, y la hipótesis de Ojeda sobre cómo se impuso el nombre de la Casita. En <a href=\"{{BASE}}patrimonio/iglesia-de-santa-maria/\">Santa María</a>, sus datos sobre la fecha de la obra y de la torre. Las demás dudas siguen abiertas, mejor acotadas."
+ },
+ {
+  "fecha": "2026-12-21",
   "titulo": "Preguntas resueltas el 21 de diciembre de 2026",
   "html": "La fecha del cerco que Enrique IV puso a <a href=\"{{BASE}}patrimonio/el-castillo/#un-castillo-de-bandos-los-asedios-del-siglo-xv\">Coca y Alaejos</a>: fue en 1464 y duró unos tres meses, desde San Juan hasta finales de septiembre, según Luis Vasallo Toranzo (<em>Los Fonseca</em>, 2018); la crónica de Galíndez de Carvajal lo cuenta también entre los hechos de 1464."
  },
