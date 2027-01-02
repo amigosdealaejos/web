@@ -168,7 +168,7 @@ PAGINAS = [
     ("historia-del-pueblo/la-villa-de-senorio/", "h-senorio", "historia", "La villa de señorío",
      "Alaejos, villa de señorío de 1452 a 1837: cómo se gobernaba, de los Fonseca a los duques de Alba, la rebelión de 1593 y la visita de Felipe III en 1600."),
     ("historia-del-pueblo/siglos-xvi-y-xvii/", "h-siglos-xvi-xvii", "historia", "Siglos XVI y XVII: esplendor y crisis",
-     "Alaejos en el Siglo de Oro: las ordenanzas de 1580, el pleito con la Mesta, el convento franciscano, la escuela y la crisis del siglo XVII."),
+     "Alaejos en el Siglo de Oro: el pleito con la Mesta, las ordenanzas de 1580, el convento franciscano, la escuela y la crisis del siglo XVII."),
     ("historia-del-pueblo/el-despoblado-de-valdefuentes/", "h-valdefuentes", "historia", "El despoblado de Valdefuentes",
      "Valdefuentes, el lugar despoblado del término de Alaejos: su torre de frontera, el señorío de los Fonseca, su despoblamiento en el siglo XVII y lo que queda."),
     ("historia-del-pueblo/las-calles-de-alaejos/", "h-calles", "historia", "Las calles de Alaejos",
